@@ -5,9 +5,7 @@
  * arguments {number|string|BigNumber}
  */
 BigNumber.sum = function () {
-  return Array.prototype.slice.call(arguments).reduce(function (sum, num) {
-    return sum.plus(num);
-  }, new BigNumber(0));
+  return Array.prototype.slice.call(arguments).reduce((sum, num) => sum.plus(num), new BigNumber(0));
 };
 ```
 

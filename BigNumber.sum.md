@@ -17,3 +17,5 @@ Usage:
 let total = BigNumber.sum(100, '200', new BigNumber(300));
 total.toString();    // '600'
 ```
+
+Contributed by [youfoundron](https://github.com/youfoundron).

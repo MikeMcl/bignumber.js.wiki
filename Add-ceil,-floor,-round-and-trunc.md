@@ -22,20 +22,20 @@ BigNumber.set({
     ALPHABET: '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ$_'
   });
   
-BigNumber.prototype.ceil = function (n) {
-  return n.integerValue(BigNumber.ROUND_CEIL);
+BigNumber.prototype.ceil = function () {
+  return this.integerValue(BigNumber.ROUND_CEIL);
 };
 
-BigNumber.prototype.floor = function (n) {
-  return n.integerValue(BigNumber.ROUND_FLOOR);
+BigNumber.prototype.floor = function () {
+  return this.integerValue(BigNumber.ROUND_FLOOR);
 };
 
-BigNumber.prototype.round = function (n) {
-  return n.integerValue(BigNumber.ROUND_HALF_CEIL);
+BigNumber.prototype.round = function () {
+  return this.integerValue(BigNumber.ROUND_HALF_CEIL);
 };
 
-BigNumber.prototype.trunc = function (n) {
-  return n.integerValue(BigNumber.ROUND_DOWN);
+BigNumber.prototype.trunc = function () {
+  return this.integerValue(BigNumber.ROUND_DOWN);
 };
 
 export default BigNumber;

@@ -1,7 +1,7 @@
 _my-bignumber.js_
 
 ```javascript
-import {BigNumber} from "bignumber.js"
+import {BigNumber} from "./bignumber.js"
 
 BigNumber.set({
     DECIMAL_PLACES: 40,

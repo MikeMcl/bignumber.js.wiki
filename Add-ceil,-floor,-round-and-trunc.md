@@ -1,7 +1,7 @@
 _my-bignumber.mjs_
 
 ```javascript
-import BigNumber from "./bignumber.js"
+import BigNumber from "./bignumber.mjs"
 
 BigNumber.set({
     DECIMAL_PLACES: 40,
@@ -41,10 +41,10 @@ BigNumber.prototype.trunc = function () {
 export default BigNumber;
 ```
 
-_main.js_
+_main.mjs_
 
 ```javascript
-import BigNumber from "./my-bignumber.js"
+import BigNumber from "./my-bignumber.mjs"
 
 let x = new BigNumber('43253.589807643345');
 x.ceil();            // '43254'

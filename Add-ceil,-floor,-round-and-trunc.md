@@ -1,4 +1,4 @@
-_my-bignumber.js_
+_my-bignumber.mjs_
 
 ```javascript
 import BigNumber from "./bignumber.js"

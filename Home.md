@@ -1,1 +1,1 @@
-Welcome to the bignumber.js wiki!
+- [Add ceil, floor, round and trunc](https://github.com/MikeMcl/bignumber.js/wiki/Add-ceil,-floor,-round-and-trunc)
